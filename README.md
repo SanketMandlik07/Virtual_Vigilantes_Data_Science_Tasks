@@ -56,6 +56,7 @@ Folder:
 
 ## Project Structure
 
+
 ```text
 Virtual_Vigilantes_Data_Science_Tasks
 │
