@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Data/FAF6.0_State.csv
+output/*.csv
+*.log

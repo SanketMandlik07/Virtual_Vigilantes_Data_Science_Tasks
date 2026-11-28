@@ -1,75 +1,37 @@
-# Virtual Vigilantes - Data Science Internship Tasks
+# Data Science Internship Projects
 
-This repository contains my completed tasks for the Virtual Vigilantes Data Science Internship.
+A collection of practical data science projects completed during internship programs.
 
-## Tasks Completed
+## Projects
 
-### Task 1 - Natural Language Processing (NLP)
+### 1. Virtual Vigilantes — Data Science Internship
+- **Task 1 — NLP:** `Task_1_NLP/`
+- **Task 2 — Exploratory Data Analysis:** `Task_2_EDA/`
 
-Performed NLP analysis on job descriptions.
+### 2. YuvaIntern — Logistics Data Science Analyst
+- **Week 1 — Data Collection and Cleaning Strategies in Logistics:** `YuvaIntern_Logistics_DS/Week_1_Data_Collection_and_Cleaning/`
+- Dataset: FAF6 State-level 2022 freight-flow data.
+- Methods: data loading, metadata inspection, missingness analysis, duplicate checks, validation of freight measures, and reproducible CSV export.
 
-**Techniques used:**
+## Technologies
+Python, Pandas, NumPy, Jupyter Notebook, Matplotlib, Seaborn, NLTK, TextBlob, Scikit-learn.
 
-* Tokenization
-* Stop-word removal
-* Lemmatization
-* Word frequency analysis
-* Sentiment analysis
-* Topic modeling using LDA
-* Data visualization
-
-Folder:
-
-`Task_1_NLP`
-
----
-
-### Task 2 - Exploratory Data Analysis (EDA)
-
-Performed exploratory data analysis on student performance data.
-
-**Analysis performed:**
-
-* Dataset inspection
-* Missing-value checking
-* Descriptive statistics
-* Score distribution
-* Gender-wise score analysis
-* Test preparation analysis
-* Reading and writing score relationship
-* Data visualization
-
-Folder:
-
-`Task_2_EDA`
-
----
-
-## Technologies Used
-
-* Python
-* Pandas
-* NLTK
-* TextBlob
-* Scikit-learn
-* Matplotlib
-
-## Project Structure
-
-
+## Repository structure
 ```text
-Virtual_Vigilantes_Data_Science_Tasks
-│
-├── Task_1_NLP
-│
-└── Task_2_EDA
+Virtual_Vigilantes_Data_Science_Tasks/
+├── Task_1_NLP/
+├── Task_2_EDA/
+└── YuvaIntern_Logistics_DS/
+    └── Week_1_Data_Collection_and_Cleaning/
+        ├── Data/
+        ├── notebooks/
+        ├── output/
+        ├── reports/
+        └── src/
 ```
 
-## Internship
-
-These projects were completed as part of my Virtual Vigilantes Data Science Internship.
+## Notes
+The large FAF6 source CSV and generated cleaned CSV are intentionally not committed to Git. Download the source from the official link documented in the YuvaIntern project README, then run the notebook or script locally. The report and reproducibility instructions are included in the project folder.
 
 ## Author
-
-Sanket
-T.Y. B.Sc. Computer Science
+Sanket Mandlik — T.Y. B.Sc. Computer Science
