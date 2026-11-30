@@ -1,0 +1,11 @@
+This project, titled “Exploratory Data Analysis and Visualization of Logistics Data,” was completed as part of the YuvaIntern Logistics Data Science Analyst Internship – Week 2.
+
+The analysis uses the Freight Analysis Framework (FAF6) State-level 2022 dataset published by the Bureau of Transportation Statistics and Oak Ridge National Laboratory. The dataset contains 599,529 records and 11 columns describing aggregate freight flows, including domestic origin and destination state codes, transportation mode, trade type, commodity group, freight tonnage and freight value.
+
+Python, Pandas and NumPy were used to inspect the dataset, calculate descriptive statistics, examine missing values and duplicates, and summarize freight patterns. Matplotlib and Seaborn were used to create histograms, scatter plots, box plots, bar charts and a correlation heatmap. The analysis also compared trade categories, transportation modes, commodity groups, and origin and destination states. An IQR-based method was applied to screen for unusual tonnage and freight-value observations.
+
+The results show that freight tonnage and freight value have highly right-skewed distributions. Their Pearson correlation is approximately 0.481, indicating a moderate positive linear association. Truck is the leading domestic transportation mode by aggregate tonnage, while natural gas and other fossil products is the largest commodity group by tonnage. Texas ranks highest in both aggregate origin and destination tonnage.
+
+The report explains the choice of visualizations, interprets the findings, provides recommendations for further logistics analysis, and documents limitations. FAF6 represents aggregate freight flows rather than individual parcel movements, so it does not directly measure delivery times, transportation costs, carrier performance or profitability.
+
+The project includes the Jupyter Notebook, metadata workbook, generated visualizations, exported analysis tables, and a Word report.
