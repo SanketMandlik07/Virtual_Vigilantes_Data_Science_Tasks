@@ -10,6 +10,7 @@ A collection of practical data science projects completed during internship prog
 
 ### 2. YuvaIntern — Logistics Data Science Analyst
 - **Week 1 — Data Collection and Cleaning Strategies in Logistics:** `YuvaIntern_Logistics_DS/Week_1_Data_Collection_and_Cleaning/`
+- **Week 5 — Simulation and Scenario Analysis for Logistics Operations:** `YuvaIntern_Logistics_DS/Week_5_Simulation/`
 - Dataset: FAF6 State-level 2022 freight-flow data.
 - Methods: data loading, metadata inspection, missingness analysis, duplicate checks, validation of freight measures, and reproducible CSV export.
 
@@ -22,12 +23,16 @@ Virtual_Vigilantes_Data_Science_Tasks/
 ├── Task_1_NLP/
 ├── Task_2_EDA/
 └── YuvaIntern_Logistics_DS/
-    └── Week_1_Data_Collection_and_Cleaning/
-        ├── Data/
-        ├── notebooks/
-        ├── output/
-        ├── reports/
-        └── src/
+    ├── Week_1_Data_Collection_and_Cleaning/
+    │   ├── Data/
+    │   ├── notebooks/
+    │   ├── output/
+    │   ├── reports/
+    │   └── src/
+    └── Week_5_Simulation/
+        ├── Week5_Logistics_Simulation.ipynb
+        ├── Week5_Logistics_Simulation_Report.md
+        └── README.md
 ```
 
 ## Notes
