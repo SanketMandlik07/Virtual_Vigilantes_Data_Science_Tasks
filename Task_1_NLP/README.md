@@ -1,79 +1,52 @@
-# Task 1 - Natural Language Processing on Text Data
+# Task 1 — Natural Language Processing on Text Data
 
-## Virtual Vigilantes Data Science Internship
+**Program:** Virtual Vigilantes Data Science Internship
 
-### Objective
+## Objective
 
-The objective of this task is to perform Natural Language Processing (NLP) on text data and identify useful information from job descriptions.
+Explore a small set of job descriptions with basic NLP techniques: tokenization, stop-word removal, lemmatization, word-frequency analysis, sentiment polarity, and Latent Dirichlet Allocation (LDA) topic exploration.
 
-### Dataset
+## Dataset and limitations
 
-The dataset contains job titles and job descriptions for different technical roles.
+- File: `jobs.csv`
+- Size: 10 example job descriptions with job titles.
+- This is a small illustrative practice dataset, not a representative sample of the job market.
+- Sentiment polarity from TextBlob is a simple general-purpose lexicon score. It does not measure job quality, employer reputation, or candidate suitability.
+- LDA topics from only 10 documents are highly exploratory and should not be treated as stable findings.
 
-Some of the job roles included are:
+## Technologies
 
-- Python Developer
-- Data Analyst
-- Java Developer
-- Web Developer
-- Data Scientist
-- Machine Learning Engineer
-- Software Developer
-- Business Analyst
-- Database Developer
-- Frontend Developer
+Python, Pandas, NLTK, TextBlob, scikit-learn, and Matplotlib.
 
-### Technologies Used
+## Workflow
 
-- Python
-- Pandas
-- NLTK
-- TextBlob
-- Scikit-learn
-- Matplotlib
+1. Load the CSV file.
+2. Normalize text, remove punctuation and English stop words, tokenize, and lemmatize.
+3. Count frequent terms across descriptions.
+4. Calculate TextBlob sentiment polarity and group descriptions as positive, negative, or neutral.
+5. Fit a three-topic LDA model and display the top terms for each topic.
 
-### NLP Techniques Used
+## Screenshots
 
-1. Tokenization
-2. Stop-word removal
-3. Lemmatization
-4. Word frequency analysis
-5. Sentiment analysis
-6. Topic modeling using LDA
+![Most common words](screenshots/common_words.png.png)
 
-### Results
+![NLP output](screenshots/nlp_output.png.png)
 
-The most common words found in the job descriptions include:
+![Sentiment analysis](screenshots/sentiment.png.png)
 
-- skill
-- required
-- SQL
-- Python
-- Git
-- data
-- development
+## Run locally
 
-The sentiment analysis classified all 10 job descriptions as Neutral.
-
-Three topics were identified using LDA:
-
-- Topic 1: SQL, skills, required, data, Git
-- Topic 2: Python, SQL, required, skills, learning
-- Topic 3: Git, design, development, skills, required
-
-### Visualizations
-
-#### Most Common Words
-
-![Most Common Words](screenshots/common_words.png)
-
-#### Sentiment Analysis
-
-![Sentiment Analysis](screenshots/sentiment.png)
-
-### How to Run
-
-Install the required libraries:
+From this folder, run:
 
 ```bash
+python -m venv .venv
+# Activate the environment, then:
 pip install -r requirements.txt
+python nlp_analysis.py
+```
+
+The script downloads the NLTK tokenizer, stop-word, and WordNet resources on first run. An internet connection may be required for these downloads.
+
+## Interpretation
+
+Treat the word counts, sentiment labels, and LDA topics as practice outputs from this small dataset. More documents, a representative sampling strategy, domain-specific validation, and human review would be required for meaningful job-market conclusions.
