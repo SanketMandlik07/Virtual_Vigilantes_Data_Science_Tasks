@@ -1,42 +1,39 @@
-# Data Science Internship Projects
+# Data Science Internship & Practice Projects
 
-A collection of practical data science projects completed during internship programs.
+A portfolio of Python, NLP, exploratory data analysis, and logistics data science work completed as learning and internship assignments.
 
 ## Projects
 
-### 1. Virtual Vigilantes — Data Science Internship
-- **Task 1 — NLP:** `Task_1_NLP/`
-- **Task 2 — Exploratory Data Analysis:** `Task_2_EDA/`
+### Virtual Vigilantes — Data Science
+- [Task 1 — NLP](Task_1_NLP/README.md): text processing and sentiment / word-frequency analysis.
+- [Task 2 — Exploratory Data Analysis](Task_2_EDA/README.md): student-performance dataset analysis and visualizations.
 
-### 2. YuvaIntern — Logistics Data Science Analyst
-- **Week 1 — Data Collection and Cleaning Strategies in Logistics:** `YuvaIntern_Logistics_DS/Week_1_Data_Collection_and_Cleaning/`
-- **Week 5 — Simulation and Scenario Analysis for Logistics Operations:** `YuvaIntern_Logistics_DS/Week_5_Simulation/`
-- Dataset: FAF6 State-level 2022 freight-flow data.
-- Methods: data loading, metadata inspection, missingness analysis, duplicate checks, validation of freight measures, and reproducible CSV export.
+### YuvaIntern — Logistics Data Science Analyst
+The canonical internship work is organized under `YuvaIntern_Logistics_DS/`.
+
+| Week | Topic | Status / notes |
+|---|---|---|
+| 1 | Data collection and cleaning | Notebook, source script and report included |
+| 2 | Exploratory data analysis | Notebook, source script and reports included |
+| 3 | Demand forecasting | Python implementation and report included; demand series is simulated |
+| 4 | Supply-chain optimization | Notebook and Python implementation included; cost/capacity inputs are hypothetical |
+| 5 | Logistics simulation | Notebook and report included; operational scenarios are simulated |
+| 6 | Logistics efficiency improvement | **Incomplete outline only**; notebook and final report have not been uploaded |
+
+Open the corresponding week folder for requirements, data instructions and limitations.
+
+## Additional files at repository root
+
+- `Week3_Demand_Forecasting.py` and `Week3_Demand_Forecasting_README.md` are an earlier standalone version of the Week 3 forecasting exercise. The canonical internship version is in `YuvaIntern_Logistics_DS/Week_3_Demand_Forecasting/`.
 
 ## Technologies
-Python, Pandas, NumPy, Jupyter Notebook, Matplotlib, Seaborn, NLTK, TextBlob, Scikit-learn.
 
-## Repository structure
-```text
-Virtual_Vigilantes_Data_Science_Tasks/
-├── Task_1_NLP/
-├── Task_2_EDA/
-└── YuvaIntern_Logistics_DS/
-    ├── Week_1_Data_Collection_and_Cleaning/
-    │   ├── Data/
-    │   ├── notebooks/
-    │   ├── output/
-    │   ├── reports/
-    │   └── src/
-    └── Week_5_Simulation/
-        ├── Week5_Logistics_Simulation.ipynb
-        ├── Week5_Logistics_Simulation_Report.md
-        └── README.md
-```
+Python, Pandas, NumPy, Matplotlib, Seaborn, NLTK, TextBlob, scikit-learn, Jupyter Notebook, and SciPy.
 
-## Notes
-The large FAF6 source CSV and generated cleaned CSV are intentionally not committed to Git. Download the source from the official link documented in the YuvaIntern project README, then run the notebook or script locally. The report and reproducibility instructions are included in the project folder.
+## Data and reproducibility
+
+Large source datasets and generated intermediate CSV files are intentionally excluded. Follow each project's README to obtain the required input data and run its notebook or script. Some forecasting and logistics exercises use simulated observations or hypothetical operating assumptions; these are educational experiments, not evidence of real company performance.
 
 ## Author
+
 Sanket Mandlik — T.Y. B.Sc. Computer Science
