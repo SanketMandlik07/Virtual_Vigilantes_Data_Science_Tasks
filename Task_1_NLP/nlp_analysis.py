@@ -16,6 +16,7 @@ from sklearn.decomposition import LatentDirichletAllocation
 
 # Download required NLTK data (run once if needed)
 nltk.download("punkt")
+nltk.download("punkt_tab")  # Required by newer NLTK releases
 nltk.download("stopwords")
 nltk.download("wordnet")
 
