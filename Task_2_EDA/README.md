@@ -6,7 +6,9 @@
 
 The objective of this task is to perform Exploratory Data Analysis (EDA) on student performance data and understand patterns in students' academic scores.
 
-### Dataset
+### Dataset and limitations
+
+The committed CSV contains **20 illustrative student records**. It is a small practice sample, not a representative or official education dataset. Any group differences are descriptive only and should not be generalized to a wider student population.
 
 The dataset contains student information and scores in:
 
