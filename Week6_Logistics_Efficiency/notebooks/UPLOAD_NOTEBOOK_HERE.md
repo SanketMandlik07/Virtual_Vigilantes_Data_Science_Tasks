@@ -1,1 +1,0 @@
-Upload the provided Week6_Final_Project.ipynb into this folder. The notebook itself has not yet been uploaded through this connection.
