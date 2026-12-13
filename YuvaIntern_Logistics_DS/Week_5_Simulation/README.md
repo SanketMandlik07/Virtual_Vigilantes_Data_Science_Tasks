@@ -6,7 +6,7 @@ Monte Carlo simulation for logistics route planning using selected FAF6 freight-
 
 ## Contents
 - `Week5_Logistics_Simulation.ipynb` – Jupyter notebook with data validation, top-20 route selection, scenario simulation, statistical comparison, charts, and CSV exports.
-- `Week5_Logistics_Simulation_Report.docx` – downloadable report is supplied with this project separately; populate the results section after running the notebook.
+- `Week5_Logistics_Simulation_Report.md` – project report in Markdown. A DOCX version is not included in this repository.
 
 ## Dataset
 The notebook uses the cleaned BTS Freight Analysis Framework (FAF6) state-level 2022 freight-flow dataset, expected as `FAF6_Cleaned.csv`. The dataset is not committed because of its size and source/distribution considerations. Place it in the notebook's working directory or one of the relative locations checked in the notebook.
@@ -16,7 +16,7 @@ The notebook uses the cleaned BTS Freight Analysis Framework (FAF6) state-level 
 2. Place `FAF6_Cleaned.csv` in a supported location.
 3. Run the notebook cells from top to bottom.
 4. Review the exported tables and charts in the `output/` directory.
-5. Replace report placeholders with the actual outputs from your run.
+5. Compare your run with the Markdown report and update the report if your results differ.
 
 ## Scenarios
 - Baseline
